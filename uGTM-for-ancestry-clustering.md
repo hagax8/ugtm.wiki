@@ -1,0 +1,1 @@
+This tutorial will show how to use uGTM for ancestry clustering.
