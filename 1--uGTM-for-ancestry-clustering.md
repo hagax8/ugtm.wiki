@@ -12,7 +12,7 @@ You can find out how these files were created by [clicking here](https://github.
 
 ## Second step: visualization:
 
-To build a map with parameters [k:m:l:s] = [16:4:0.1:0.3] and 10 principal components, run the following command:
+To build a map with parameters [k,m,l,s] = [16,4,0.1,0.3] and 10 principal components, run the following command:
 
 python runGTM.py --model GTM --data recoded_1000G.noadmixed.mat --labels recoded_1000G.raw.noadmixed.lbls3 --labeltype discrete --out outputname --pca --n_components 10 --regularization 0.1 --rbf_width_factor 0.3 --missing --missing_strategy median --random_state 8 --ids recoded_1000G.raw.noadmixed.ids
 
