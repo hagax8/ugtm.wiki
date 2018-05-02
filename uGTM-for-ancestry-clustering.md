@@ -40,7 +40,7 @@ This will give you:
 * posterior probabilities for the whole test set (output_group_probabilities.csv)
 * a map with projected test set colored in black.
 
-The projection for MXL population (Mexicans) can be visualized here: [1000G_GTM_projection_MXL.html](http://wwww.lovingscience.com/ancestries/downloads/1000G_GTM_projection_MXL.html)
+The projection for MXL population (Mexicans) can be visualized here: [1000G_GTM_projection_MXL.html](http://www.lovingscience.com/ancestries/downloads/1000G_GTM_projection_MXL.html)
 
 
 
