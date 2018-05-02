@@ -4,4 +4,4 @@
 
 Go to the tutorial of your choice:
 
-* [Tutorial for clustering and classifying Human Ancestry.](https://github.com/hagax8/uGTM/wiki/1--uGTM-for-ancestry-clustering)
+* [Tutorial for clustering and classifying Human Ancestry.](https://github.com/hagax8/uGTM/wiki/1.-uGTM-for-ancestry-clustering)
