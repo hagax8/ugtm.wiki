@@ -17,13 +17,13 @@ To build a map with parameters [k:m:l:s] = [16:4:0.1:0.3] and 10 principal compo
 python runGTM.py --model GTM --data recoded_1000G.noadmixed.mat --labels recoded_1000G.raw.noadmixed.lbls3 --labeltype discrete --out outputname --pca --n_components 10 --regularization 0.1 --rbf_width_factor 0.3 --missing --missing_strategy median --random_state 8 --ids recoded_1000G.raw.noadmixed.ids
 
 It should be noted that our genotype file has missing values that we are handling with the --missing and --missing strategy options. You should obtain a pdf and an html file. The html file looks like this:
-[1000G_GTM_20populations.html](1000G_GTM_20populations.html)
+[1000G_GTM_20populations.html](http://www.lovingscience.com/ancestries/downloads/1000G_GTM_20populations.html)
 
 To build a t-SNE map, run: 
 
 python runGTM.py --model GTM --data recoded_1000G.noadmixed.mat --labels recoded_1000G.raw.noadmixed.lbls3 --labeltype discrete --out outputname --pca --n_components 10 --missing --missing_strategy median --random_state 8 --ids recoded_1000G.raw.noadmixed.ids
 
-Click here to access the t-SNE map: [1000G_t-SNE_20populations.html](1000G_t-SNE_20populations.html)
+Click here to access the t-SNE map: [1000G_t-SNE_20populations.html](http://www.lovingscience.com/ancestries/downloads/1000G_t-SNE_20populations.html)
 
 ## Third step: evaluation of classification performances in a crossvalidation experiment, compare GTM and linear SVM:
 python runGTM.py --model GTM --data recoded_1000G.noadmixed.mat --labels recoded_1000G.raw.noadmixed.lbls3 --labeltype discrete --out outputname --pca --n_components 10 --missing --missing_strategy median --random_state 8 --crossvalidate
@@ -40,7 +40,7 @@ This will give you:
 * posterior probabilities for the whole test set (output_group_probabilities.csv)
 * a map with projected test set colored in black.
 
-The projection for MXL population (Mexicans) can be visualized here: [1000G_GTM_projection_MXL.html](wwww.lovingscience.com/ancestries/downloads/1000G_GTM_projection_MXL.html)
+The projection for MXL population (Mexicans) can be visualized here: [1000G_GTM_projection_MXL.html](http://wwww.lovingscience.com/ancestries/downloads/1000G_GTM_projection_MXL.html)
 
 
 
