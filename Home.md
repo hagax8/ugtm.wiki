@@ -1,4 +1,4 @@
-## Welcome to the uGTM wiki!
+## Welcome to the ugtm workflow wiki!
 
 ### Tutorials:
 
